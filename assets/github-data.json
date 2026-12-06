@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "username": "Jikugodwill",
-  "syncedDateUTC": "2026-12-05",
+  "syncedDateUTC": "2026-12-06",
   "source": "GitHub GraphQL contribution calendar and REST public repositories/languages",
   "contributionScope": "Workflow-token-visible calendar; private activity may be incomplete. See docs/profile-telemetry.md.",
   "window": {
-    "start": "2025-11-30",
-    "end": "2026-12-05",
-    "days": 371,
+    "start": "2025-12-07",
+    "end": "2026-12-06",
+    "days": 365,
     "timezone": "UTC"
   },
   "summary": {
@@ -83,55 +83,13 @@
     }
   ],
   "projectWindow": {
-    "start": "2026-09-07",
-    "end": "2026-12-05",
+    "start": "2026-09-08",
+    "end": "2026-12-06",
     "days": 90
   },
   "projectScope": "Your GitHub-counted commits, pull requests, issues and reviews in public repositories, including organization repositories; profile repository excluded.",
   "topProjects": [],
   "calendar": [
-    {
-      "date": "2025-11-30",
-      "weekday": 0,
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-01",
-      "weekday": 1,
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-02",
-      "weekday": 2,
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-03",
-      "weekday": 3,
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-04",
-      "weekday": 4,
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-05",
-      "weekday": 5,
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-06",
-      "weekday": 6,
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2025-12-07",
       "weekday": 0,
@@ -2313,6 +2271,12 @@
     {
       "date": "2026-12-05",
       "weekday": 6,
+      "count": 0,
+      "level": "NONE"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": 0,
       "count": 0,
       "level": "NONE"
     }
